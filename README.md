@@ -93,7 +93,7 @@ Matrix input that arrives together with somatic spiking can trigger dendritic Ca
 
 The thesis asks whether raising the matrix share of thalamic drive shifts the cortex from segregation toward integration. The model is built in three gated phases: single cells (this repo), a thalamocortical microcircuit, and a 16-area network sweep. Phase 1 makes sure each cell behaves like its biological counterpart before any synapses are added. BAC firing in the PT cell matters most, since it is how matrix input is expected to act.
 
-## Conclusion
+## results
 
 All 16 gate checks pass.
 
