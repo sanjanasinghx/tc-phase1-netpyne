@@ -2,7 +2,7 @@
 
 Phase 1 of a core/matrix thalamocortical model: four single cells, the checks they must pass, and the same cells run in the NetPyNE GUI.
 
-## Content
+## what
 
 Four cell types, built in NEURON and written as NetPyNE `cellParams` in `cells.py`:
 
