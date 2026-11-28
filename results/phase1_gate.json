@@ -1,0 +1,299 @@
+{
+ "IT": {
+  "passive": {
+   "vrest": -70.86586803403027,
+   "rin_MOhm": 199.73235845827105,
+   "sag_ratio": 0.013624217976652926
+  },
+  "fI_Hz": {
+   "0.02": 0.0,
+   "0.05": 0.0,
+   "0.1": 0.0,
+   "0.15": 8.0,
+   "0.2": 30.0,
+   "0.3": 90.0,
+   "0.4": 158.0,
+   "0.6": 250.0
+  },
+  "rheobase_nA": 0.15,
+  "ap": {
+   "threshold": -37.50236416688043,
+   "peak": 37.02788754332198,
+   "halfwidth": 0.6000000000001364,
+   "ahp": 13.927851755387337
+  },
+  "adaptation_ratio": 3.29317269075947
+ },
+ "PT": {
+  "passive": {
+   "vrest": -71.19186744508151,
+   "rin_MOhm": 64.38914840433597,
+   "sag_ratio": 0.1485059839532805
+  },
+  "fI_Hz": {
+   "0.02": 0.0,
+   "0.05": 0.0,
+   "0.1": 0.0,
+   "0.15": 0.0,
+   "0.2": 0.0,
+   "0.3": 102.0,
+   "0.4": 156.0,
+   "0.6": 214.0
+  },
+  "rheobase_nA": 0.3,
+  "ap": {
+   "threshold": -41.880181354358776,
+   "peak": 32.95173024330285,
+   "halfwidth": 0.6750000000001535,
+   "ahp": 11.493770782449026
+  },
+  "adaptation_ratio": 1.2391304347868348,
+  "BAC": {
+   "soma": {
+    "n_soma_spikes": 1,
+    "tuft_peak_mV": -65.56760775520293,
+    "tuft_ms_above_m20": 0.0
+   },
+   "tuft": {
+    "n_soma_spikes": 0,
+    "tuft_peak_mV": -58.622426140549614,
+    "tuft_ms_above_m20": 0.0
+   },
+   "both": {
+    "n_soma_spikes": 5,
+    "tuft_peak_mV": 4.003548349563896,
+    "tuft_ms_above_m20": 11.325000000000001
+   }
+  }
+ },
+ "PV": {
+  "passive": {
+   "vrest": -69.99997651844126,
+   "rin_MOhm": 173.23033850358343,
+   "sag_ratio": 1.6406889044909436e-15
+  },
+  "fI_Hz": {
+   "0.02": 0.0,
+   "0.05": 0.0,
+   "0.1": 22.0,
+   "0.15": 68.0,
+   "0.2": 98.0,
+   "0.3": 146.0,
+   "0.4": 184.0,
+   "0.6": 246.0
+  },
+  "rheobase_nA": 0.1,
+  "ap": {
+   "threshold": -41.15521466526707,
+   "peak": 42.60014282850161,
+   "halfwidth": 0.4499999999995907,
+   "ahp": 36.16144698999925
+  },
+  "adaptation_ratio": 1.0000000000045475
+ },
+ "TC": {
+  "passive": {
+   "vrest": -61.71309053463289,
+   "rin_MOhm": 60.808169729206014,
+   "sag_ratio": 0.4864967666423059
+  },
+  "fI_Hz": {
+   "0.02": 0.0,
+   "0.05": 0.0,
+   "0.1": 0.0,
+   "0.15": 0.0,
+   "0.2": 24.0,
+   "0.3": 34.0,
+   "0.4": 44.0,
+   "0.6": 62.0
+  },
+  "rheobase_nA": 0.2,
+  "ap": {
+   "threshold": -35.7167750878144,
+   "peak": 48.356412823272436,
+   "halfwidth": 0.6249999999994316,
+   "ahp": 34.21397045322375
+  },
+  "adaptation_ratio": 0.9993979530448819,
+  "modes": {
+   "burst": {
+    "hold_nA": -0.16605758666992188,
+    "n_spikes": 5,
+    "first_isi_ms": 3.3749999999969305,
+    "latency_ms": 17.749999999847944
+   },
+   "tonic": {
+    "hold_nA": 0.22985458374023438,
+    "n_spikes": 12,
+    "first_isi_ms": 21.124999999980787,
+    "latency_ms": 19.59999999984626
+   },
+   "rebound": {
+    "n_spikes": 2,
+    "first_isi_ms": 9.925000000036107
+   }
+  }
+ },
+ "_checks": [
+  {
+   "cell": "IT",
+   "check": "vrest",
+   "value": -70.86586803403027,
+   "target": [
+    -75,
+    -62
+   ],
+   "passed": true
+  },
+  {
+   "cell": "IT",
+   "check": "rin_MOhm",
+   "value": 199.73235845827105,
+   "target": [
+    60,
+    300
+   ],
+   "passed": true
+  },
+  {
+   "cell": "IT",
+   "check": "adaptation",
+   "value": 3.29317269075947,
+   "target": [
+    1.3,
+    20
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PT",
+   "check": "vrest",
+   "value": -71.19186744508151,
+   "target": [
+    -72,
+    -60
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PT",
+   "check": "rin_MOhm",
+   "value": 64.38914840433597,
+   "target": [
+    25,
+    150
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PT",
+   "check": "sustained firing @0.4 nA (last spike >550 ms)",
+   "value": 596.5249999999787,
+   "target": [
+    550,
+    600
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PV",
+   "check": "vrest",
+   "value": -69.99997651844126,
+   "target": [
+    -75,
+    -62
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PV",
+   "check": "rin_MOhm",
+   "value": 173.23033850358343,
+   "target": [
+    60,
+    250
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PV",
+   "check": "adaptation",
+   "value": 1.0000000000045475,
+   "target": [
+    0.7,
+    1.3
+   ],
+   "passed": true
+  },
+  {
+   "cell": "TC",
+   "check": "vrest",
+   "value": -61.71309053463289,
+   "target": [
+    -72,
+    -58
+   ],
+   "passed": true
+  },
+  {
+   "cell": "TC",
+   "check": "rin_MOhm",
+   "value": 60.808169729206014,
+   "target": [
+    50,
+    300
+   ],
+   "passed": true
+  },
+  {
+   "cell": "TC",
+   "check": "burst: >=2 spikes at ISI<8ms from -75",
+   "value": 3.3749999999969305,
+   "target": [
+    0,
+    8
+   ],
+   "passed": true
+  },
+  {
+   "cell": "TC",
+   "check": "tonic: regular firing (1st ISI>10ms) from -58",
+   "value": 21.124999999980787,
+   "target": [
+    10,
+    1000.0
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PT",
+   "check": "BAC: soma pulse alone -> 1 spike",
+   "value": 1,
+   "target": [
+    1,
+    1
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PT",
+   "check": "BAC: tuft input alone -> no somatic spike",
+   "value": 0,
+   "target": [
+    0,
+    0
+   ],
+   "passed": true
+  },
+  {
+   "cell": "PT",
+   "check": "BAC: paired -> >=3 spikes + tuft Ca spike >10ms",
+   "value": 5,
+   "target": [
+    3,
+    20
+   ],
+   "passed": true
+  }
+ ]
+}

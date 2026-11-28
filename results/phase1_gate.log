@@ -1,0 +1,25 @@
+
+Start time:  2026-11-27 11:11:30.688160
+  Number of cells on node 0: 4 
+  Done; cell creation time = 0.03 s.
+
+=== PHASE 1 GATE ===
+PASS  IT   vrest                                               -70.87   target (-75, -62)
+PASS  IT   rin_MOhm                                            199.73   target (60, 300)
+PASS  IT   adaptation                                            3.29   target (1.3, 20)
+PASS  PT   vrest                                               -71.19   target (-72, -60)
+PASS  PT   rin_MOhm                                             64.39   target (25, 150)
+PASS  PT   sustained firing @0.4 nA (last spike >550 ms)       596.52   target (550, 600)
+PASS  PV   vrest                                               -70.00   target (-75, -62)
+PASS  PV   rin_MOhm                                            173.23   target (60, 250)
+PASS  PV   adaptation                                            1.00   target (0.7, 1.3)
+PASS  TC   vrest                                               -61.71   target (-72, -58)
+PASS  TC   rin_MOhm                                             60.81   target (50, 300)
+PASS  TC   burst: >=2 spikes at ISI<8ms from -75                 3.37   target (0, 8)
+PASS  TC   tonic: regular firing (1st ISI>10ms) from -58        21.12   target (10, 1000.0)
+PASS  PT   BAC: soma pulse alone -> 1 spike                      1.00   target (1, 1)
+PASS  PT   BAC: tuft input alone -> no somatic spike             0.00   target (0, 0)
+PASS  PT   BAC: paired -> >=3 spikes + tuft Ca spike >10ms       5.00   target (3, 20)
+
+16/16 checks passed
+saved results/phase1_gate.png

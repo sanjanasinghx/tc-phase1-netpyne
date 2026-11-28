@@ -1,0 +1,38 @@
+{
+ "BAC soma only: spikes": [
+  "1",
+  "1"
+ ],
+ "BAC tuft only: spikes": [
+  "0",
+  "0"
+ ],
+ "BAC paired: spikes": [
+  "5",
+  "5"
+ ],
+ "BAC tuft Ca >-20 mV (ms)": [
+  "11.2",
+  "11.3"
+ ],
+ "TC burst 1st ISI (ms)": [
+  "2.95",
+  "3.37"
+ ],
+ "TC tonic 1st ISI (ms)": [
+  "21.3",
+  "21.1"
+ ],
+ "IT adaptation (last/first ISI)": [
+  "3.08",
+  "3.29*"
+ ],
+ "PV adaptation (last/first ISI)": [
+  "0.99",
+  "1.00*"
+ ],
+ "PT: last spike to step end (ms)": [
+  "0.8",
+  "3.5"
+ ]
+}
