@@ -82,7 +82,7 @@ NetPyNE-UI/npenv/bin/python tc-phase1-netpyne/gui/phase1_gui_figure.py
 
 This writes `results/gui/phase1_gui_summary.png` and `results/gui/phase1_gui_values.json`.
 
-## Context
+## why
 
 The thalamus helps set how the cortex balances segregated processing (local, specialised) against integrated processing (brain-wide) [5, 7]. Thalamic relay cells fall along a gradient between two types:
 
